@@ -6,7 +6,7 @@ on:
       - main
 
 env:
-  PROJECT_ID: stately-furnace-478214-t5
+  PROJECT_ID: secure-garden-478214-q9
   SERVICE_NAME: election-assistant
   REGION: us-central1
 
